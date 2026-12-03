@@ -8,6 +8,7 @@ This guide has been tested on the following operating systems:
 - Windows Server 2025
 
 Task Scheduler is available on older Windows operating systems, but has not been tested on the following:
+
 Desktop:
 - Windows 2000
 - Windows XP
