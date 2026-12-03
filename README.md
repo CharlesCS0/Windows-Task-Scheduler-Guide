@@ -35,7 +35,7 @@ A guide to help users automate PowerShell scripts using Windows Task Scheduler
 
 # How to open Task Schedular
 
-### Method 1: Windows run
+### Method 1: Windows Run
 
 Press -> Windows key + R
 
