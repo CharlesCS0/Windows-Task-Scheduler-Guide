@@ -20,7 +20,7 @@ A guide to help users automate PowerShell scripts using Windows Task Scheduler
 
 ### Method 1: Windows run
 
-Press -> Windows + R
+Press -> Windows key + R
 
 A pop up windows appears and you insert the command below: 
 
@@ -29,8 +29,9 @@ taskschd.msc
 ```
 
 
-### Method 2: CLI - PowerShell or Command Promote 
+### Method 2: CLI 
 
+Open either PowerShell or Command Promote and type:
 
 ```
 taskschd.msc
@@ -38,8 +39,12 @@ taskschd.msc
 
 ### Method 3: GUI
 
-Search -> Windows Tool -> Task Scheduler
+Press -> Windows key
 
+Search for:
+```
+taskschd.msc
+```
 
 # Your first automation
 
