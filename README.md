@@ -18,7 +18,7 @@ A guide to help users automate PowerShell scripts using Windows Task Scheduler
 
 # How to open Task Schedular
 
-### Windows run
+### Method 1: Windows run
 
 Press -> Windows + R
 
@@ -29,14 +29,14 @@ taskschd.msc
 ```
 
 
-### CLI - PowerShell or Command Promote 
+### Method 2: CLI - PowerShell or Command Promote 
 
 
 ```
 taskschd.msc
 ```
 
-### GUI
+### Method 3: GUI
 
 Search -> Windows Tool -> Task Scheduler
 
