@@ -7,11 +7,27 @@ This guide has been tested on the following operating systems:
 - Windows 11 Pro
 - Windows Server 2025
 
-It may work with older Windows operating systems however it has not been tested so your experience might different.
+Task Scheduler is available on older Windows operating systems, but has not been tested on the following:
+Desktop:
+- Windows 2000
+- Windows XP
+- Windows Vista
+- Windows 7
+- Windows 8.1
 
-Any <kbd>.PS1</kbd> file you choose to run thought Task Scheduler use at your own risk
+Server:
+- Windows Server 2003
+- Windows Server 2008
+- Windows Server 2012
+- Windows Server 2016
+- Windows Server 2019
+- Windows Server 2022
 
-Review scripts and understand what they do before you automate it.
+Following this guide on untested operating systems is at your own risk.
+
+Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your own risk
+
+Review scripts and understand what they do before automating them.
 
 
 A guide to help users automate PowerShell scripts using Windows Task Scheduler
