@@ -59,7 +59,7 @@ Press -> Windows key
 
 Search for:
 ```
-taskschd.msc
+Task Scheduler
 ```
 
 # Your first automation
