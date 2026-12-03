@@ -16,6 +16,21 @@ Review scripts and understand what they do before you automate it.
 
 A guide to help users automate PowerShell scripts using Windows Task Scheduler
 
+# How to open Task Schedular
+
+### Windows + R
+
+taskschd.msc
+
+### CLI - PowerShell or Command Promote 
+
+taskschd.msc
+
+### GUI
+
+
+# <next part>
+
 
 taskschd.msc
 
