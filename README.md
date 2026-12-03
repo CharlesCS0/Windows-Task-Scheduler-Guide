@@ -18,21 +18,33 @@ A guide to help users automate PowerShell scripts using Windows Task Scheduler
 
 # How to open Task Schedular
 
-### Windows + R
+### Windows run
 
+Press -> Windows + R
+
+A pop up windows appears and you insert the command below: 
+
+```
 taskschd.msc
+```
+
 
 ### CLI - PowerShell or Command Promote 
 
+
+```
 taskschd.msc
+```
 
 ### GUI
 
+Search -> Windows Tool -> Task Scheduler
 
-# <next part>
+
+# Your first automation
 
 
-taskschd.msc
+
 
 # Links
 
