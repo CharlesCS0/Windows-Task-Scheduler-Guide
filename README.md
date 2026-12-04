@@ -72,7 +72,7 @@ Task Scheduler
 
 When Task Schedular opens you will see this menu on the right-hand side.
 
-![TS](./TS-RightSideMenu.png)
+![TS-R](./TS-RightSideMenu.png)
 
 Press -> Create Task
 
@@ -101,7 +101,11 @@ Test - that outputs the word "Hello World".
 
 The tiggers tab allows you to set when the task will happen and you can chose many factors such as: Time/Date, Status (One time, Daily, Weekly, Monthly) and more.
 
-You can use the image below as reference 
+You can use the image below as reference
+
+![TS-T](./TS-Times.png)
+
+
 
 ### Create Task - Actions Tab
 
