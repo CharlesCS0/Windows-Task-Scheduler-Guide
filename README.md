@@ -33,6 +33,9 @@ Review scripts and understand what they do before automating them.
 
 A guide to help users automate PowerShell scripts using Windows Task Scheduler
 
+Recommend backup your current operating systems at this link -> [Windows Backup](https://github.com/CharlesCS0/Windows-Backup)
+
+
 # How to open Task Schedular
 
 ### Method 1: Windows Run
@@ -130,8 +133,18 @@ Start in:
 C:\path\to\your\folder\Test.ps1
 ```
 
-# Next steps
+# Verification 
 
+To check if you script will run. Stay on the Task Schedar application.
+
+On the left hand side you should see "Task Schedar", click on it.
+
+A section called "Active Tasks" be on the bottom and located what you named the task.
+
+If you followed this guide one to one it should be called:
+```
+Test
+```
 
 # Links
 
