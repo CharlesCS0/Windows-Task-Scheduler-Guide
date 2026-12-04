@@ -81,7 +81,7 @@ Press -> Create Task
 
 ## Create Task - Geberal Tab 
 
-A popup windows should appear called "Create Task", with many blank files.
+A popup windows should appear called "Create Task", with many blank fields.
 
 This guide will use the <kbd>.PS1</kbd> file as an example.
 
@@ -145,6 +145,14 @@ If you followed this guide one to one it should be called:
 ```
 Test
 ```
+
+# How to delete this test
+
+Double click the task you made.
+
+On the right-hand side there should be a menu and press "Delete"
+
+A pop up should appear and selected "Yes"
 
 # Links
 
