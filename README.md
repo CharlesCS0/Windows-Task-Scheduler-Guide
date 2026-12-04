@@ -112,6 +112,7 @@ The actions tab
 Setting this as the following:
 
 Action:
+
 Start a program
 
 Program/script: 
