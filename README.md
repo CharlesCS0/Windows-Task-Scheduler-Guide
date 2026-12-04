@@ -158,4 +158,6 @@ A pop up should appear and selected "Yes"
 
 Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-scheduler-start-page
 
+Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-triggers
+
 Video - https://www.youtube.com/watch?v=GOkAy2RqRQk
