@@ -41,6 +41,7 @@ Press -> Windows key + R
 
 A pop up windows appears and you insert the command below: 
 
+
 ```
 taskschd.msc
 ```
@@ -65,9 +66,13 @@ Task Scheduler
 
 # Your first automation
 
+When Task Schedular opens you will see this menu on the right-hand side.
+
 ![TS](./TS-RightSideMenu.png)
 
+Press -> Create Task
 
+A popup windows should appear
 
 # Links
 
