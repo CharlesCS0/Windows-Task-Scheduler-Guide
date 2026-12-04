@@ -69,7 +69,7 @@ Task Scheduler
 
 # Your first automation
 
-## Task Schedar 
+### Task Schedar 
 
 **Note: There is a <kbd>.PS1</kbd> you can download that outputs the text "Hello World" for testing purpose if you wish to use it."
 
@@ -79,7 +79,7 @@ When Task Schedular opens you will see this menu on the right-hand side.
 
 Press -> Create Task
 
-## Create Task - Geberal Tab 
+### Create Task - General Tab 
 
 A popup windows should appear called "Create Task", with many blank fields.
 
@@ -100,7 +100,7 @@ Description:
 Test - that outputs the word "Hello World".
 ```
 
-## Create Task - Triggers Tab
+### Create Task - Triggers Tab
 
 The tiggers tab allows you to set when the task will happen and you can chose many factors such as: Time/Date, Status (One time, Daily, Weekly, Monthly) and more.
 
