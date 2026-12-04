@@ -65,6 +65,7 @@ Task Scheduler
 
 # Your first automation
 
+![TS](./TS-RightSideMenu.png)
 
 
 
