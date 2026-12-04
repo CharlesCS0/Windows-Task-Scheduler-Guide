@@ -76,7 +76,7 @@ When Task Schedular opens you will see this menu on the right-hand side.
 
 Press -> Create Task
 
-### Create Task - Geberal Tab 
+## Create Task - Geberal Tab 
 
 A popup windows should appear called "Create Task", with many blank files.
 
@@ -97,7 +97,7 @@ Description:
 Test - that outputs the word "Hello World".
 ```
 
-### Create Task - Triggers Tab
+## Create Task - Triggers Tab
 
 The tiggers tab allows you to set when the task will happen and you can chose many factors such as: Time/Date, Status (One time, Daily, Weekly, Monthly) and more.
 
@@ -105,11 +105,29 @@ You can use the image below as reference
 
 ![TS-T](./TS-Times.png)
 
+## Create Task - Actions Tab
 
+The actions tab
 
-### Create Task - Actions Tab
+Setting this as the following:
 
+Action:
+Start a program
 
+Program/script: 
+```
+powershell.exe
+```
+
+Add arguments:
+```
+-NoProfile -ExecutionPolicy Bypass -File "C:\path\to\your\folder\Test.ps1"
+```
+
+Start in:
+```
+C:\path\to\your\folder\Test.ps1
+```
 
 # Next steps
 
