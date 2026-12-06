@@ -164,6 +164,6 @@ Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-trigge
 
 Microsoft - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
 
-esri - https://www.esri.com/arcgis-blog/products/arcgis-pro/analytics/schedule-a-python-script-or-model-to-run-at-a-prescribed-time-2019-update
+Esri - https://www.esri.com/arcgis-blog/products/arcgis-pro/analytics/schedule-a-python-script-or-model-to-run-at-a-prescribed-time-2019-update
 
 Video (8:24) - https://www.youtube.com/watch?v=GOkAy2RqRQk
