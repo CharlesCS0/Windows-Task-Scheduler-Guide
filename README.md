@@ -1,4 +1,4 @@
-# Windows-Task-Scheduler-Guide
+# Windows Task Scheduler Guide
 
 # Disclaimer
 
@@ -32,7 +32,11 @@ Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your ow
 
 Review scripts and understand what they do before automating them.
 
-A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as <kbd>.BAT</kbd>
+A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as:
+- <kbd>.BAT</kbd>
+- <kbd>.CMD</kbd>
+- <kbd>.PY</kbd>
+- <kbd>.VBS</kbd>
 
 Recommend backup your current operating systems at this link -> [Windows-Backup](https://github.com/CharlesCS0/Windows-Backup)
 
@@ -162,5 +166,7 @@ Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-schedu
 Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-triggers
 
 Microsoft - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
+
+esri - https://www.esri.com/arcgis-blog/products/arcgis-pro/analytics/schedule-a-python-script-or-model-to-run-at-a-prescribed-time-2019-update
 
 Video (8:24) - https://www.youtube.com/watch?v=GOkAy2RqRQk
