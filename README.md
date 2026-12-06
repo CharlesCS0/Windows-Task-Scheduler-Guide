@@ -75,7 +75,7 @@ Task Scheduler
 
 ### Task Schedar 
 
-**Note: There is a <kbd>.PS1</kbd> you can download that outputs the text "Hello World" for testing purpose if you wish to use it."
+**Note: There is a <kbd>.PS1</kbd> you can download that outputs the text "Hello World" for testing purpose if you wish to use it.**
 
 When Task Schedular opens you will see this menu on the right-hand side.
 
