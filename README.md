@@ -31,11 +31,11 @@ Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your ow
 Review scripts and understand what they do before automating them. </br>
 
 A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as:
-- Batch (.BAT)
-- Command Script (.CMD)
-- PowerShell (.PS1)
-- Python (.PY)
-- VBScript (.VBS)
+- Batch <kbd>.BAT</kbd>
+- Command Script <kbd>.CMD</kbd>
+- PowerShell <kbd>.PS1</kbd>
+- Python <kbd>.PY</kbd>
+- VBScript <kbd>.VBS</kbd>
 
 Recommend backup your current operating systems at this link -> [Windows-Backup](https://github.com/CharlesCS0/Windows-Backup)
 
