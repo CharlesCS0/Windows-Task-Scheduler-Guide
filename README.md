@@ -162,4 +162,6 @@ Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-schedu
 
 Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-triggers
 
+Micorosft - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
+
 Video (8:24) - https://www.youtube.com/watch?v=GOkAy2RqRQk
