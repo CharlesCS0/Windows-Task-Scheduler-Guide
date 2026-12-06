@@ -6,6 +6,7 @@ This guide has been tested on the following operating systems:
 - Windows 10 Pro (64-bit)
 - Windows 11 Pro
 - Windows Server 2025
+- Windows Server 2028 Preview
 
 Task Scheduler is available on older Windows operating systems, but has not been tested on the following:
 
