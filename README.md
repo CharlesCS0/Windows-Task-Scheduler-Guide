@@ -37,7 +37,7 @@ A guide to help users automate PowerShell scripts using Windows Task Scheduler. 
 - Python <kbd>.PY</kbd>
 - VBScript <kbd>.VBS</kbd>
 
-Recommend backup your current operating systems at this link -> [Windows-Backup](https://github.com/CharlesCS0/Windows-Backup)
+It is recommended to backup your current operating systems at this link -> [Windows-Backup](https://github.com/CharlesCS0/Windows-Backup)
 
 
 # How to open Task Schedular
