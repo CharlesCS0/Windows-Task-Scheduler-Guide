@@ -26,11 +26,9 @@ Server:
 - Windows Server 2019
 - Windows Server 2022
 
-Following this guide on untested operating systems is at your own risk.
-
-Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your own risk
-
-Review scripts and understand what they do before automating them.
+Following this guide on untested operating systems is at your own risk. </br>
+Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your own risk </br>
+Review scripts and understand what they do before automating them. </br>
 
 A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as: </br>
 <kbd>.BAT</kbd>, <kbd>.CMD</kbd>, <kbd>.PY</kbd>, <kbd>.VBS</kbd>
@@ -83,8 +81,7 @@ Press -> Create Task
 
 ### Create Task - General Tab 
 
-A popup windows should appear called "Create Task", with many blank fields.
-
+A popup windows should appear called "Create Task", with many blank fields. </br>
 This guide will use the <kbd>.PS1</kbd> file as an example.
 
 Name:
@@ -104,8 +101,7 @@ Test - that outputs the word "Hello World".
 
 ### Create Task - Triggers Tab
 
-The tiggers tab allows you to set when the task will happen and you can chose many factors such as: Time/Date, Status (One time, Daily, Weekly, Monthly) and more.
-
+The tiggers tab allows you to set when the task will happen and you can chose many factors such as: Time/Date, Status (One time, Daily, Weekly, Monthly) and more. </br>
 You can use the image below as reference
 
 ![TS-T](./TS-Times.png)
@@ -137,16 +133,16 @@ C:\path\to\your\folder\Test.ps1
 
 # Verification 
 
-To check if you script will run. Stay on the Task Schedar application.
-
-On the left hand side you should see "Task Schedar", click on it.
-
-A section called "Active Tasks" be on the bottom and located what you named the task.
-
+To check if you script will run. Stay on the Task Schedar application. </br>
+On the left hand side you should see "Task Schedar", click on it. </br>
+A section called "Active Tasks" be on the bottom and located what you named the task. </br>
 If you followed this guide one to one it should be called:
 ```
 Test
 ```
+
+To test it is working you can click the task and on the right hand side press "Run"
+
 
 # How to delete this test
 
