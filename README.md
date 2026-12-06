@@ -26,9 +26,9 @@ Server:
 - Windows Server 2019
 - Windows Server 2022
 
-Following this guide on untested operating systems is at your own risk. </br>
-Any file you choose to run through Task Scheduler use at your own risk </br>
-Review scripts and understand what they do before automating them. </br>
+Following this guide on untested operating systems is at your own risk.
+Any file you choose to run through Task Scheduler use at your own risk.
+Review scripts and understand what they do before automating them.
 
 A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as:
 - Batch <kbd>.BAT</kbd>
@@ -137,9 +137,9 @@ C:\path\to\your\folder\Test.ps1
 
 # Verification 
 
-To check if you script will run. Stay on the Task Schedar application. </br>
-On the left hand side you should see "Task Schedar", click on it. </br>
-A section called "Active Tasks" be on the bottom and located what you named the task. </br>
+To check if you script will run. Stay on the Task Schedar application.
+On the left hand side you should see "Task Schedar", click on it.
+A section called "Active Tasks" be on the bottom and located what you named the task.
 If you followed this guide one to one it should be called:
 ```
 Test
