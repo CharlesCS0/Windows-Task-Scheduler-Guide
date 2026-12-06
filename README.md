@@ -27,7 +27,7 @@ Server:
 - Windows Server 2022
 
 Following this guide on untested operating systems is at your own risk. </br>
-Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your own risk </br>
+Any file you choose to run through Task Scheduler use at your own risk </br>
 Review scripts and understand what they do before automating them. </br>
 
 A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as:
