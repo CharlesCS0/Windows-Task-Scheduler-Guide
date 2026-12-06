@@ -32,7 +32,7 @@ Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your ow
 
 Review scripts and understand what they do before automating them.
 
-A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as:
+A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as: </br>
 <kbd>.BAT</kbd>, <kbd>.CMD</kbd>, <kbd>.PY</kbd>, <kbd>.VBS</kbd>
 
 Recommend backup your current operating systems at this link -> [Windows-Backup](https://github.com/CharlesCS0/Windows-Backup)
