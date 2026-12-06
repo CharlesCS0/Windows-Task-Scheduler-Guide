@@ -30,13 +30,6 @@ Following this guide on untested operating systems is at your own risk.
 Any file you choose to run through Task Scheduler use at your own risk.
 Review scripts and understand what they do before automating them.
 
-A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as:
-- Batch <kbd>.BAT</kbd>
-- Command Script <kbd>.CMD</kbd>
-- PowerShell <kbd>.PS1</kbd>
-- Python <kbd>.PY</kbd>
-- VBScript <kbd>.VBS</kbd>
-
 It is recommended to backup your current operating systems at this link -> [Windows-Backup](https://github.com/CharlesCS0/Windows-Backup)
 
 
@@ -74,6 +67,14 @@ Task Scheduler
 # Your first automation
 
 ### Task Schedar 
+
+Task Scheduler can use these file types:
+- Batch <kbd>.BAT</kbd>
+- Command Script <kbd>.CMD</kbd>
+- PowerShell <kbd>.PS1</kbd>
+- Python <kbd>.PY</kbd>
+- VBScript <kbd>.VBS</kbd>
+
 
 **Note: There is a <kbd>.PS1</kbd> you can download that outputs the text "Hello World" for testing purpose if you wish to use it.**
 
