@@ -1,4 +1,4 @@
-# Windows-PowerShell-Automation-Guide
+# Windows-Task-Scheduler-Guide
 
 # Disclaimer
 
@@ -32,8 +32,7 @@ Any <kbd>.PS1</kbd> file you choose to run through Task Scheduler use at your ow
 
 Review scripts and understand what they do before automating them.
 
-
-A guide to help users automate PowerShell scripts using Windows Task Scheduler
+A guide to help users automate PowerShell scripts using Windows Task Scheduler. Additionally other file types could be used such as <kbd>.BAT</kbd>
 
 Recommend backup your current operating systems at this link -> [Windows-Backup](https://github.com/CharlesCS0/Windows-Backup)
 
@@ -162,6 +161,6 @@ Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-schedu
 
 Microsoft - https://learn.microsoft.com/en-us/windows/win32/taskschd/task-triggers
 
-Micorosft - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
+Microsoft - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
 
 Video (8:24) - https://www.youtube.com/watch?v=GOkAy2RqRQk
