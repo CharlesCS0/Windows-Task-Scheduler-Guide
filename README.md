@@ -104,6 +104,8 @@ Description:
 Test - that outputs the word "Hello World".
 ```
 
+**Note: When the author was creating this guide, they did not change the "Configure for" dropdown, whilst using this on the tested operating systems.**
+
 ### Create Task - Triggers Tab
 
 The tiggers tab allows you to set when the task will happen and you can chose many factors such as: Time/Date, Status (One time, Daily, Weekly, Monthly) and more. </br>
